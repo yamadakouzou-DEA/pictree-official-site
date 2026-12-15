@@ -10,3 +10,5 @@
 /news/4532/     /en/news/4532/  301
 /en/news/5054   /news/5054/     301
 /en/news/5054/  /news/5054/     301
+/wp-sitemap.xml   /sitemap.xml   301
+/sitemap_index.xml /sitemap.xml  301

@@ -8,10 +8,18 @@ OUT = "/home/claude/pictree-site"
 UA = {"User-Agent": "Mozilla/5.0 (pictree-migration)"}
 
 def get(url, binary=False):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        data = r.read()
-    return data if binary else data.decode("utf-8")
+    import time
+    for n in range(4):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = r.read()
+            return data if binary else data.decode("utf-8")
+        except urllib.error.HTTPError:
+            raise
+        except Exception:
+            if n == 3: raise
+            time.sleep(2 * (n + 1))
 
 def download_upload(abs_url):
     """Mirror /wp-content/uploads/... to the same path in the site. Returns root-relative path."""

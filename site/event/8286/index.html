@@ -248,6 +248,29 @@ body:has(.pt-manual){overflow-x:clip;overflow-y:visible}
 .pt-manual .update-list a::after{content:" ›"}
 .pt-manual .update-foot{font-size:12.8px;color:var(--ng)}
 .pt-manual [id]{scroll-margin-top:64px}
+
+/* 12/3 追加：よくある質問 */
+.pt-manual .faq-group{display:grid;gap:8px}
+.pt-manual .faq-group h3{font-size:15.2px;color:var(--steel);padding-top:6px}
+.pt-manual .faq details[open]{border-color:var(--steel)}
+.pt-manual .faq summary{list-style:none;display:flex;gap:10px;align-items:flex-start;line-height:1.6}
+.pt-manual .faq summary::-webkit-details-marker{display:none}
+.pt-manual .faq summary::before{content:"Q";flex:none;font-family:var(--f-num);font-weight:700;font-size:15.2px;background:var(--steel);color:#fff;border-radius:4px;padding:0 7px;margin-top:1px}
+.pt-manual .faq summary::after{content:"+";margin-left:auto;flex:none;font-weight:700;color:var(--muted)}
+.pt-manual .faq details[open] summary::after{content:"−"}
+.pt-manual .faq .a{display:grid;gap:8px;margin-top:10px;padding:10px 0 2px 34px;border-top:1px dashed var(--line);position:relative;font-size:14.72px}
+.pt-manual .faq .a::before{content:"A";position:absolute;left:0;top:10px;font-family:var(--f-num);font-weight:700;font-size:15.2px;background:var(--accent);color:var(--accent-ink);border-radius:4px;padding:0 7px}
+.pt-manual .faq .a p{margin:0;color:var(--ink);font-size:inherit}
+.pt-manual .faq .a ul,.pt-manual .faq .a ol{margin:0;padding-left:1.2em;display:grid;gap:4px}
+.pt-manual .faq .a ul li{list-style:disc}
+.pt-manual .faq .a ol li{list-style:decimal}
+.pt-manual .faq .a a{color:var(--steel)}
+.pt-manual .faq .a .mute{color:var(--muted);font-size:13.76px}
+.pt-manual .faq table{width:100%;max-width:100%;margin:0;border:0;border-collapse:collapse;font-size:13.44px}
+.pt-manual .faq th,.pt-manual .faq td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.pt-manual .faq th{background:var(--bg);font-weight:700}
+.pt-manual .faq-contact{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14.4px}
+.pt-manual .faq-contact a{color:var(--steel);font-weight:700}
 .pt-manual .jsub{font-size:13.6px;font-weight:700;padding-top:6px;border-top:1px dashed color-mix(in srgb,var(--ok) 40%,transparent)}
 .pt-manual .must{background:var(--surface);border:3px solid var(--ng);border-radius:12px;overflow:hidden}
 .pt-manual .must-head{background:var(--ng);color:#fff;padding:8px 14px;display:flex;align-items:center;gap:10px}
@@ -343,6 +366,7 @@ body:has(.pt-manual){overflow-x:clip;overflow-y:visible}
   <li><a href="#guy">支線の地際</a></li>
   <li><a href="#check">送信前チェック</a></li>
   <li><a href="#report">報告方法</a></li>
+  <li><a href="#faq">よくある質問</a></li>
 </ul></nav>
 
 <section id="why">
@@ -358,7 +382,7 @@ body:has(.pt-manual){overflow-x:clip;overflow-y:visible}
 <section id="safety">
   <div class="safety">
     <strong>撮影より安全が優先です</strong>
-    <p>撮影前に周囲の交通状況を確認し、安全が確保できる状態で撮影してください。車道側に回り込むなど危険があると判断したときは、無理をせず安全な位置から撮影してください。私有地には立ち入らないでください。</p>
+    <p>撮影前に周囲の交通状況を確認し、安全が確保できる状態で撮影してください。車道側に回り込むなど危険があると判断したときは、無理をせず安全な位置から撮影してください。私有地には立ち入らないでください（所有者の許可がある場合を除く）。</p>
   </div>
   <div class="bring"><strong>持ち物：軍手（推奨）</strong><p>地際の草・枯れ草・落ち葉・小石を取り除くときに使います。素手で触るとけがをするおそれがあるので、軍手の持参をおすすめします。</p></div>
 </section>
@@ -619,8 +643,30 @@ body:has(.pt-manual){overflow-x:clip;overflow-y:visible}
   <p>街路樹や動かせない物で地際が見えないとき、支線カバーを安全に動かせないときなど、撮影できない場合はアプリの「報告」から報告してください。</p>
   <div class="steps"><figure><img decoding="async" src="/wp-content/uploads/2026/10/pt-manual-34.jpg" alt="報告手順1の画面"><figcaption><span class="num">1</span>対象アセットのアイコンをタップ</figcaption></figure><figure><img decoding="async" src="/wp-content/uploads/2026/10/pt-manual-35.jpg" alt="報告手順2の画面"><figcaption><span class="num">2</span>右上のメガホンマークをタップ</figcaption></figure><figure><img decoding="async" src="/wp-content/uploads/2026/10/pt-manual-36.jpg" alt="報告手順3の画面"><figcaption><span class="num">3</span>撮影対象に発生している問題にチェックを入れて「次へ」をタップ</figcaption></figure><figure><img decoding="async" src="/wp-content/uploads/2026/10/pt-manual-37.jpg" alt="報告手順4の画面"><figcaption><span class="num">4</span>役立ちそうな写真があれば「撮影する」ボタンから撮影し、「送信する」をタップ</figcaption></figure></div>
 </section>
+<section id="faq">
+  <span class="eyebrow">Q&amp;A</span>
+  <h2>よくある質問</h2>
+  <p>2026年11月26日・27日のユーザー説明会でいただいたご質問をまとめました。質問をタップ（クリック）すると回答が開きます。</p>
+  <div class="faq">
+<div class="faq-group"><h3>撮影基準・撮り方</h3><details><summary>NGになる基準を教えてください</summary><div class="a"><p><b>露出させた地面と電柱・支線の境目がはっきり見えるかどうか</b>が基準です。草・枯れ草・落ち葉・小石で隠れている場合（踏み固めただけの場合を含む）はNGになります。</p><p>そのほか、近すぎて鋼管柱の左右両端が写っていない、遠すぎて根元が確認できない、根元がピンボケしている写真もNGです。<a href="#steel-ex">OK例・NG例</a>もご確認ください。</p></div></details>
+<details><summary>草や木が多く、完全に取り除けません</summary><div class="a"><p>草をすべて取り除く必要はありません。<b>撮影する3方向それぞれで、地面との境目が見えていればOK</b>です。</p><p>木の幹・根・植え込みなど取り除けないもので境目が見えない場合は、撮影してもNGになるため、撮影せずに「報告」してください（<a href="#report">報告方法</a>）。</p></div></details>
+<details><summary>壁などの障害物があって、うまく撮れません</summary><div class="a"><p>撮影方向は自由です。壁のない方向で3方向撮れる場合は撮影してください。壁で塞がれているなどで3方向から撮れない場合は「報告」してください。</p></div></details>
+<details><summary>支線カバーが土に埋まっています。掘って支線が見えるようにするべきですか？</summary><div class="a"><p>穴が浅く、上から地際まで写る場合はそのまま撮影して問題ありません。</p><p>穴が深く暗くて奥まで見えない場合や、カバーを上げると周りに土の壁ができている場合は、周りの土を少し崩して地際が写るように撮影してください。</p></div></details>
+<details><summary>点検の仕事をしている方は、草木などをどう取り除いていますか？</summary><div class="a"><p>点検作業者が現地で確認する際は、カッターやスコップで地際を少し掘ったり、草を刈ったりしたうえで確認しています。</p></div></details></div>
+<div class="faq-group"><h3>支線カバー</h3><details><summary>支線カバーが上に持ち上がりません</summary><div class="a"><p>住宅の建て替え時の盛り土などで、カバーの下部が土に埋まって動かなくなっていることがあります。無理に動かさず、撮影せずに「報告」してください。固着したカバーを無理に動かすと、破損やけがにつながるおそれがあります。</p></div></details>
+<details><summary>支線カバーを動かして壊してしまったら、どうなりますか？</summary><div class="a"><p>支線カバーは通常、動かして壊れるものではありません。</p><ul><li>軽い力で持ち上げて動かない場合や、明らかに劣化している場合は、それ以上力を入れずに「報告」してください。</li><li>万一破損してしまった場合でも、責任を問われることはありません。ピクトレCS（<a href="mailto:pictree_cs@dea.sg">pictree_cs@dea.sg</a>）へご報告ください。</li></ul></div></details></div>
+<div class="faq-group"><h3>積雪・冬季の撮影</h3><details><summary>雪が積もっているときはどう撮ればよいですか？</summary><div class="a"><ul><li><b>全景</b>：電柱に雪や氷が付いていても、電柱のてっぺんと根元が画面に入っていれば撮影して問題ありません。雪や氷を落とす必要はありません。</li><li><b>番号札</b>：雪で隠れている場合は、可能な範囲で払ってから撮影してください。</li><li><b>地際</b>：雪も草や落ち葉と同じ考え方です。境目が見えていなければNGになるため、可能であれば取り除いてから撮影してください。</li><li>除雪で雪が積み上がっている、危険があるといった場合は、無理に作業や撮影をせず、「報告」してください。</li></ul></div></details>
+<details><summary>冬の積雪地域での撮影は危険ではありませんか？</summary><div class="a"><p><b>撮影より安全を優先してください。</b>雪や凍結などで少しでも危険を感じる場合は、撮影せずに「報告」してください。</p><p>大雪の際は無理をせず、雪解け後に撮影いただければ幸いです。本シーズンは雪解けの頃まで期間がありますので、時期をずらしての撮影をご検討ください。</p></div></details></div>
+<div class="faq-group"><h3>撮影できないときの報告</h3><details><summary>撮影できないときは、どう報告すればよいですか？</summary><div class="a"><p>撮影せずに、アプリの「報告」から次の手順で報告してください。</p><ol><li>対象のアイコンをタップ</li><li>右上のメガホンマークをタップ</li><li>該当する問題にチェックを入れて「次へ」をタップ</li><li>写真があれば撮影して「送信する」をタップ</li></ol><p>状況の写真を撮っていただくと、状況が伝わりやすくなります。画面の例は<a href="#report">報告方法</a>をご覧ください。</p></div></details>
+<details><summary>電波がない場所では、その場で報告できません</summary><div class="a"><p>現在のアプリでは、<b>オフライン時も報告できます</b>。最新版にアップデートしてご利用ください。</p></div></details></div>
+<div class="faq-group"><h3>作業の法的な扱い・私有地</h3><details><summary>草や土砂を取り除くことは、法的に問題ありませんか？</summary><div class="a"><p>私有地以外の場所であれば、草や土砂などを取り除くこと自体は基本的に問題ありません。公道から手の届く範囲で作業してください。道路脇の土砂も、私道以外の道路沿いに立っている電柱であれば、取り除いても基本的に問題ありません。</p><p>民家や道路脇の植え込み・花壇など、誰かが管理している植物は取り除かず「報告」してください。</p></div></details>
+<details><summary>私有地にある電柱は、所有者の許可を取れば撮影してよいですか？</summary><div class="a"><p>はい。マニュアルでは、トラブル防止のため私有地には立ち入らないようお願いしていますが、<b>事前に所有者の許可を取っていただければ、撮影して問題ありません</b>。</p></div></details></div>
+<div class="faq-group"><h3>周囲の方への対応</h3><details><summary>作業中に周囲の人から声をかけられたら、どう説明すればよいですか？</summary><div class="a"><p>その場を離れずに立ち止まり、ご不安をおかけしたことをお詫びしたうえで、<b>電柱の点検に協力していること、撮影した写真は点検業務に使われること</b>を丁寧にご説明ください。住宅や人は撮影しないこともあわせてお伝えください。</p><ul><li>不明点があればピクトレCS（<a href="mailto:pictree_cs@dea.sg">pictree_cs@dea.sg</a>）をご案内ください。</li><li>「写真を撮っているだけです」と言ってすぐに立ち去ると、不安や誤解を招くため避けてください。</li><li>ご説明しても不安なご様子のときは、無理に会話を続けず、問い合わせ先だけをお伝えください。</li></ul><p>詳しい対応方法と説明文の例は、お知らせ記事「<a href="/news/7288/" target="_blank" rel="noopener">【重要】プレイマナー順守・徹底のお願い（再周知）</a>」をご覧ください。</p></div></details></div>
+  </div>
+  <p class="faq-contact">ここにないご質問・ご意見は、ピクトレCS（<a href="mailto:pictree_cs@dea.sg">pictree_cs@dea.sg</a>）までメールでお寄せください。</p>
+</section>
 
-<footer>本マニュアルは、設備管理者の撮影基準をもとにピクトレ運営が作成しています。撮影基準は変更になる場合があります。（2026年11月20日更新）</footer>
+<footer>本マニュアルは、設備管理者の撮影基準をもとにピクトレ運営が作成しています。撮影基準は変更になる場合があります。（撮影基準：2026年11月20日更新／よくある質問：2026年12月3日追加）</footer>
 </div>
 
 <script>
