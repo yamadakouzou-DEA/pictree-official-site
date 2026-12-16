@@ -256,53 +256,6 @@ footer .copy{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);c
 #count .pict b{font-family:var(--fnum);font-weight:800;font-size:22px;color:var(--blue2)}
 @media(max-width:600px){#count .ask input{width:6.5em}#count .result{padding:22px 20px}#count .result dl{grid-template-columns:1fr;gap:2px}#count .result dd{margin-bottom:8px}#count .mapbox{aspect-ratio:1/1}}
 
-/* ===== 判定ごっこ ===== */
-#judge .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-#judge .top .sec-h{margin:0}
-#judge .lang{display:flex;gap:4px;background:var(--sky);padding:4px;border-radius:999px}
-#judge .lang button{font:inherit;font-size:13px;font-weight:700;padding:6px 14px;border:0;background:transparent;color:var(--ink2);border-radius:999px;cursor:pointer}
-#judge .lang button[aria-pressed="true"]{background:#fff;color:var(--blue);box-shadow:0 1px 3px rgba(17,56,95,.15)}
-#judge .lead{margin:12px 0 24px}
-#judge .card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);box-shadow:var(--shadow)}
-#judge .card>.final{grid-column:1/-1}
-#judge .photo{background:#DCE3EC;aspect-ratio:4/3;display:grid;place-items:center;position:relative;max-width:100%;align-self:start}
-#judge .photo svg{width:100%;height:100%;display:block}
-#judge .photo .tag{position:absolute;left:14px;top:12px;background:rgba(17,56,95,.88);color:#fff;font-size:13px;padding:3px 12px;border-radius:999px}
-#judge .body{padding:28px 28px 28px;min-width:0}
-#judge .q{font-family:var(--fd);font-weight:900;font-size:22px;margin:0 0 8px;color:var(--navy)}
-#judge .crit{font-size:13px;color:var(--ink2);margin:0 0 18px;line-height:1.75}
-#judge .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-#judge .opt{font:inherit;font-family:var(--fd);font-weight:900;font-size:20px;padding:18px 12px;border-radius:16px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:76px;transition:border-color .15s,background .15s}
-#judge .opt.ok{color:var(--green-d)}#judge .opt.ng{color:var(--red)}
-#judge .opt.ok:hover{border-color:var(--green);background:var(--green-bg)}
-#judge .opt.ng:hover{border-color:var(--red);background:var(--red-bg)}
-#judge .opt:disabled{cursor:default;opacity:.55}
-#judge .opt:focus-visible,#judge .reason:focus-visible,#judge .next:focus-visible{outline:3px solid var(--blue2);outline-offset:3px}
-#judge .reasons{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
-#judge .reason{font:inherit;font-size:14px;line-height:1.5;padding:12px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
-#judge .reason:hover{border-color:var(--blue)}
-@media(max-width:860px){#judge .card{grid-template-columns:1fr}#judge .body{padding:22px 20px 24px}}
-@media(max-width:560px){#judge .reasons{grid-template-columns:1fr}#judge .opt{font-size:18px;min-height:64px}}
-#judge .fb{margin-top:16px;padding:16px 18px;border-radius:14px;font-size:14px;line-height:1.75}
-#judge .fb.good{background:var(--green-bg);border:1px solid var(--green)}
-#judge .fb.bad{background:var(--red-bg);border:1px solid var(--red)}
-#judge .fb b{font-family:var(--fd);display:block;font-size:17px;margin-bottom:2px}
-#judge .peers{margin-top:10px;font-size:13px;color:var(--ink2)}
-#judge .peers span{display:inline-block;padding:2px 10px;border-radius:999px;background:#fff;margin-right:6px;margin-top:4px}
-#judge .next{font:inherit;font-family:var(--fd);font-weight:700;font-size:16px;padding:12px 24px;border-radius:999px;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;margin-top:14px}
-#judge .next:hover{background:var(--navy);border-color:var(--navy)}
-#judge .prog{display:flex;gap:6px;margin:0 0 14px}
-#judge .prog i{flex:1;height:6px;border-radius:3px;background:var(--line)}
-#judge .prog i.d{background:var(--blue)}
-#judge .prog i.c{background:var(--yellow)}
-#judge .final{text-align:center;padding:40px 24px}
-#judge .final .rank{font-family:var(--fd);font-size:clamp(30px,5vw,44px);font-weight:900;margin:6px 0;color:var(--navy)}
-#judge .final .score{font-size:18px;color:var(--ink2);font-family:var(--fnum);font-weight:600}
-#judge .final .outs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:22px}
-#judge .final a,#judge .final .outs button{font:inherit;font-family:var(--fd);font-weight:700;font-size:15px;text-decoration:none;padding:12px 20px;border-radius:999px;border:2px solid var(--blue);color:var(--blue);background:#fff;cursor:pointer}
-#judge .final a.pri{background:var(--blue);color:#fff}
-#judge .acc{font-size:12px;color:var(--ink3);margin-top:16px}
-#judge .sr{position:absolute;left:-9999px}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 
 
@@ -381,7 +334,7 @@ h2,.sec-h{color:var(--navy)}
 }
 
 /* ===== カード共通（紺フチ＋ずらし影） ===== */
-.mi,.how>div,.panel,#count .result,#judge .card,.linkrow,.dlbox{border:3px solid var(--ol)!important;box-shadow:var(--hs)!important;border-radius:22px}
+.mi,.how>div,.panel,#count .result,.linkrow,.dlbox{border:3px solid var(--ol)!important;box-shadow:var(--hs)!important;border-radius:22px}
 #count .mapbox{border:3px solid var(--ol);box-shadow:var(--hs);border-radius:22px}
 
 /* missions */
@@ -429,21 +382,6 @@ h2,.sec-h{color:var(--navy)}
 @media(max-width:860px){#count .count-head .mascot{width:120px;margin-bottom:-20px}}
 @media(max-width:600px){#count .count-head{grid-template-columns:1fr 92px;gap:8px}#count .count-head .mascot{width:92px;margin-bottom:0}#count .ask{border-radius:24px;padding:12px 14px}}
 
-/* judge */
-#judge .lang{border:3px solid var(--ol);background:#fff}
-#judge .lang button[aria-pressed="true"]{background:var(--navy);color:#fff;box-shadow:none}
-#judge .photo{border-right:3px solid var(--ol)}
-#judge .opt{border:3px solid var(--ol);font-size:22px}
-#judge .opt.ok{background:#EEF8EC;box-shadow:0 5px 0 var(--green-d)}
-#judge .opt.ng{background:#FCEDEA;box-shadow:0 5px 0 var(--red)}
-#judge .opt.ok:hover,#judge .opt.ng:hover{transform:translateY(3px);box-shadow:0 2px 0 var(--ol);border-color:var(--ol)}
-#judge .reason{border:2px solid var(--ol);box-shadow:0 3px 0 var(--ol)}
-#judge .reason:hover{background:var(--yl2);border-color:var(--ol)}
-#judge .next{border:3px solid var(--ol);box-shadow:var(--hs-s)}
-#judge .prog i{height:10px;border-radius:5px;border:2px solid var(--ol);background:#fff}
-#judge .prog i.d{background:var(--blue2)}
-#judge .prog i.c{background:var(--yl)}
-@media(max-width:860px){#judge .photo{border-right:0;border-bottom:3px solid var(--ol)}}
 
 /* impact */
 .demo .k{display:inline-block;background:var(--yl);color:var(--navy);border-radius:999px;padding:2px 14px;font-weight:900;transform:rotate(-2deg)}
@@ -490,7 +428,6 @@ footer{border-top:0}
 @media(max-width:900px){.kv h1 .big em,.kv h1 .big .hi{-webkit-text-stroke:9px #fff}.kv h1 .big .hi{filter:drop-shadow(0 4px 0 var(--ol))}}
 .demo .hl,.dlbox h2 .hl{background:none;padding:0}
 .demo h2,.dlbox h2{text-shadow:0 4px 0 rgba(0,0,0,.22)}
-#judge .body{align-self:center}
 @media(max-width:600px){#count .count-head{display:block;position:relative}#count .count-head h2{padding-right:84px}#count .count-head .mascot{position:absolute;right:-6px;top:-30px;width:84px}}
 
 #count .share{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
@@ -505,7 +442,7 @@ footer{border-top:0}
 <body>
 <header><div class="wrap nav">
  <a class="logo" href="/"><img src="assets/logo.png" alt="ピクトレ"></a>
- <ul><li><a href="#count">ニッポンを数える</a></li><li><a href="#missions">ミッション</a></li><li><a href="#how">遊び方</a></li><li><a href="#judge">判定ごっこ</a></li><li><a href="#news">ニュース</a></li></ul>
+ <ul><li><a href="#count">ニッポンを数える</a></li><li><a href="#missions">ミッション</a></li><li><a href="#how">遊び方</a></li><li><a href="#news">ニュース</a></li></ul>
  <a class='biz' href='/business/'>法人・自治体の方へ</a>
  <a class="dl" href="#faq">アプリを入れる</a>
 </div></header>
@@ -563,13 +500,6 @@ footer{border-top:0}
  </div>
 </div></section>
 
-<section id="judge"><div class="wrap">
- <div class="top"><h2 class="sec-h"><span class="hl" id="t-title">判定ごっこ</span></h2><div class="lang" role="group" aria-label="Language"><button type="button" data-l="ja" aria-pressed="true">日本語</button><button type="button" data-l="en" aria-pressed="false">English</button></div></div>
- <p class="lead" id="t-lead">市民が撮った写真が、設備の確認に「使える」か「使えない」かを判定してみましょう。ピクトレでは、在宅の鑑定士がこの判定を担っています。時間制限はありません。キーボードだけでも遊べます。</p>
- <div class="prog" id="prog" aria-hidden="true"></div>
- <div class="card" id="card" aria-live="polite"></div>
- <p class="acc" id="t-acc">操作：Tabで移動、Enter/Spaceで選択。画面読み上げに対応しています。写真はイラストです。</p>
-</div></section>
 <section id="impact" class="demo"><div class="wrap">
  <div class="k">インフラの民主化、とは</div>
  <h2><span class="hl">あなたの撮影の行き先</span></h2>
@@ -611,7 +541,7 @@ footer{border-top:0}
 <footer><div class="wrap">
  <div class="cols">
   <div><img src="assets/logo.png" alt="ピクトレ" style="height:30px"><p style="margin-top:8px">街を歩く。その行動が、社会を動かす。</p><div style="display:flex;gap:12px;margin-top:12px"><a href="https://x.com/pictree_dea"><img src="assets/ico-x.svg" alt="X" style="height:20px"></a><a href="https://www.youtube.com/@pictree_dea"><img src="assets/ico-youtube.svg" alt="YouTube" style="height:20px"></a><a href="https://www.tiktok.com/@pictree_dea"><img src="assets/ico-tiktok.svg" alt="TikTok" style="height:20px"></a><a href="https://www.instagram.com/pictree_dea/"><img src="assets/ico-insta.svg" alt="Instagram" style="height:20px"></a></div></div>
-  <div><b>遊ぶ</b><ul><li><a href="#count">ニッポンを数える</a></li><li><a href="#missions">開催中のミッション</a></li><li><a href="#how">遊び方</a></li><li><a href="#reward">特典と上達</a></li><li><a href="#judge">判定ごっこ</a></li><li><a href="/faq/">FAQ・サポート</a></li></ul></div>
+  <div><b>遊ぶ</b><ul><li><a href="#count">ニッポンを数える</a></li><li><a href="#missions">開催中のミッション</a></li><li><a href="#how">遊び方</a></li><li><a href="#reward">特典と上達</a></li><li><a href="/faq/">FAQ・サポート</a></li></ul></div>
   <div><b>知る</b><ul><li><a href="#impact">撮影の行き先</a></li><li><a href="/news/">ニュース</a></li><li><a href="/business/">法人・自治体の方へ</a></li><li><a href="/form/">お問い合わせ</a></li></ul></div>
   <div><b>規約</b><ul><li><a href="/terms-of-use/">利用規約</a></li><li><a href="/policy/">プライバシーポリシー</a></li><li><a href="/payment-services-act/">資金決済法に基づく表示</a></li><li><a href="/terms/">特定商取引法に基づく表示</a></li></ul></div>
  </div>
@@ -818,73 +748,6 @@ async function go(raw){
 }
 $("#form").addEventListener("submit",e=>{e.preventDefault();go($("#q").value)});
 window.addEventListener("load",()=>{const q=new URLSearchParams(location.search).get("q");if(q){const el=document.getElementById("q");if(el)el.value=q;go(q);}else{render("電柱",PARTNER["電柱"],"seed");}});
-
-})();</script>
-<script>(function(){
-
-const I18N={ja:{title:"判定ごっこ",lead:"市民が撮った写真が、設備の確認に「使える」か「使えない」かを判定してみましょう。ピクトレでは、在宅の鑑定士がこの判定を担っています。時間制限はありません。キーボードだけでも遊べます。",q:"この写真は、設備の確認に使える？",crit:"基準：対象が全体まで写っている／ブレ・暗すぎがない／遠すぎない／人の顔・表札・ナンバーが写っていない",ok:"使える",ng:"使えない",why:"理由を選んでください",reasons:["人の顔・表札・ナンバーが写っている","遠すぎて対象が小さい","ブレている・暗い","対象が違う・画角が足りない"],good:"正解",bad:"惜しい",peers:"ほかの判定者：",agree:"3人が一致したので、この判定が確定します",disagree:"判定が割れたので、運営が最終確認します",next:"次の写真",finish:"結果を見る",rank:["見習い鑑定士","一人前の鑑定士","鑑定マイスター"],score:n=>`10問中 ${n}問 正解`,again:"もう一度",real:"本物の判定に参加する（鑑定士募集）",apply:"実際の判定のお仕事に応募する",applyLead:"10問中9問以上の方は、在宅の鑑定士（判定の仕事）に応募できます。本物の写真10問で二次確認のあと、見習い鑑定士として登録。報酬は判定ごとのミッション報酬（海外からも受け取れます）。",notyet:n=>`あと${n}問正解で、実際の判定のお仕事に応募できます`,form:["お住まいの国・地域","判定できる言語","在宅でPC/スマホから参加できる","連絡先（メール）"],send:"応募内容を送る",sent:"受け付けました。本物の判定10問のご案内をお送りします。",play:"ピクトレで撮る側になる",acc:"操作：Tabで移動、Enter/Spaceで選択。画面読み上げに対応しています。写真はイラストです。",tags:{pole:"電柱",light:"街路灯",mirror:"カーブミラー",shelter:"避難所の標識",shop:"店舗の外観"}},
- en:{title:"Judge It",lead:"Decide whether a citizen's photo can be used for inspection. In Pictree, home-based reviewers make these calls. No time limit. Fully playable with a keyboard.",q:"Can this photo be used for inspection?",crit:"Criteria: whole object in frame / not blurry or dark / not too far / no faces, nameplates or license plates",ok:"Usable",ng:"Not usable",why:"Pick the reason",reasons:["A face, nameplate or license plate is visible","Too far — the object is tiny","Blurry or too dark","Wrong object or missing angle"],good:"Correct",bad:"Not quite",peers:"Other reviewers:",agree:"All three agree — this judgment is final",disagree:"Reviewers disagree — staff will make the final call",next:"Next photo",finish:"See results",rank:["Apprentice reviewer","Qualified reviewer","Master reviewer"],score:n=>`${n} of 10 correct`,again:"Play again",real:"Join real reviews (reviewer sign-up)",apply:"Apply for real review work",applyLead:"Score 9 or more out of 10 to apply as a home-based reviewer. After a second check on 10 real photos, you join as an apprentice reviewer. Pay per review as mission rewards (receivable from overseas).",notyet:n=>`${n} more correct to unlock the application`,form:["Country / region","Languages you can review in","I can join from home on PC/phone","Contact (email)"],send:"Send application",sent:"Received. We will send you 10 real photos for the second check.",play:"Become a photographer in Pictree",acc:"Controls: Tab to move, Enter/Space to select. Screen-reader friendly. Illustrations stand in for photos (to be replaced with approved real photos).",tags:{pole:"Utility pole",light:"Street light",mirror:"Curve mirror",shelter:"Shelter sign",shop:"Shop exterior"}}};
-let L="ja";
-// 設問：kind, answer(ok/ng), reason index, scene params
-const Q=[
- {k:"pole",a:"ok"},{k:"pole",a:"ng",r:0,face:true},{k:"light",a:"ng",r:1,far:true},{k:"mirror",a:"ok"},{k:"pole",a:"ng",r:2,blur:true},
- {k:"shelter",a:"ok"},{k:"shop",a:"ng",r:0,plate:true},{k:"light",a:"ok"},{k:"mirror",a:"ng",r:3,crop:true},{k:"shelter",a:"ng",r:1,far:true}
-];
-function scene(q){ // イラスト生成（写真の代用）
- const s=q.far?0.35:q.crop?1.8:1; const blur=q.blur?' filter="url(#b)"':'';
- let obj='';
- if(q.k==="pole") obj=`<g transform="translate(400 420) scale(${s})"${blur}><rect x="-14" y="-300" width="28" height="300" fill="#8E8E8E"/><rect x="-90" y="-280" width="180" height="10" fill="#5A5A5A"/><rect x="-70" y="-240" width="140" height="8" fill="#5A5A5A"/><circle cx="-60" cy="-290" r="7" fill="#DDD"/><circle cx="60" cy="-290" r="7" fill="#DDD"/><rect x="-10" y="-200" width="20" height="40" fill="#F2B61C"/></g>`;
- if(q.k==="light") obj=`<g transform="translate(400 430) scale(${s})"${blur}><rect x="-8" y="-320" width="16" height="320" fill="#7A7F86"/><path d="M0 -320 q60 -10 80 20" stroke="#7A7F86" stroke-width="14" fill="none" stroke-linecap="round"/><ellipse cx="86" cy="-296" rx="26" ry="12" fill="#F2B61C"/></g>`;
- if(q.k==="mirror") obj=`<g transform="translate(400 430) scale(${s})"${blur}><rect x="-7" y="-300" width="14" height="300" fill="#8E8E8E"/><circle cx="0" cy="-330" r="70" fill="#F07A1C"/><circle cx="0" cy="-330" r="56" fill="#CFE4F2"/><circle cx="-18" cy="-348" r="14" fill="#fff" opacity=".8"/></g>`;
- if(q.k==="shelter") obj=`<g transform="translate(400 430) scale(${s})"${blur}><rect x="-6" y="-300" width="12" height="300" fill="#8E8E8E"/><rect x="-120" y="-330" width="240" height="90" rx="8" fill="#2E8B57"/><circle cx="-70" cy="-285" r="22" fill="#fff"/><path d="M-82 -285 l12 -14 l12 14 z" fill="#2E8B57"/><rect x="-30" y="-300" width="130" height="14" fill="#fff"/><rect x="-30" y="-278" width="90" height="10" fill="#fff" opacity=".8"/></g>`;
- if(q.k==="shop") obj=`<g transform="translate(400 460) scale(${s})"${blur}><rect x="-220" y="-260" width="440" height="260" fill="#E9DCC5"/><rect x="-200" y="-240" width="400" height="60" fill="#C2572E"/><rect x="-150" y="-160" width="110" height="160" fill="#8FB3D9"/><rect x="40" y="-160" width="110" height="160" fill="#8FB3D9"/><rect x="-40" y="-150" width="70" height="150" fill="#5A4636"/></g>`;
- const face=q.face?`<g transform="translate(560 520)"><circle cx="0" cy="-60" r="36" fill="#F3C9A8"/><circle cx="-12" cy="-66" r="4" fill="#333"/><circle cx="12" cy="-66" r="4" fill="#333"/><path d="M-12 -48 q12 10 24 0" stroke="#333" stroke-width="3" fill="none"/><rect x="-40" y="-24" width="80" height="90" rx="20" fill="#3A6EA5"/></g>`:'';
- const plate=q.plate?`<g transform="translate(250 560)"><rect x="-90" y="-40" width="180" height="70" rx="12" fill="#2F2F2F"/><rect x="-60" y="-20" width="120" height="36" fill="#fff"/><text x="0" y="6" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#111">品川 300</text></g>`:'';
- const dark=q.blur?`<rect width="800" height="600" fill="#000" opacity=".35"/>`:'';
- return `<svg viewBox="0 0 800 600" role="img" aria-label="illustration"><defs><filter id="b"><feGaussianBlur stdDeviation="6"/></filter></defs><rect width="800" height="600" fill="#CFE0EE"/><rect y="420" width="800" height="180" fill="#9DB3A6"/><rect y="440" width="800" height="40" fill="#8A8F96"/>${obj}${face}${plate}${dark}</svg>`;
-}
-let i=0, correct=0, picked=null;
-const $=s=>document.querySelector("#judge "+s);
-function t(){return I18N[L]}
-function prog(){$("#prog").innerHTML=Q.map((_,k)=>`<i class="${k<i?'d':k===i?'c':''}"></i>`).join("")}
-function renderQ(focus){
- prog(); picked=null; const q=Q[i]; const tt=t();
- $("#card").innerHTML=`<div class="photo">${scene(q)}<span class="tag">${tt.tags[q.k]}　${i+1}/${Q.length}</span></div>
- <div class="body"><p class="q">${tt.q}</p><p class="crit">${tt.crit}</p>
- <div class="opts"><button class="opt ok" data-a="ok">${tt.ok}</button><button class="opt ng" data-a="ng">${tt.ng}</button></div>
- <div id="reasons"></div><div id="fb"></div></div>`;
- document.querySelectorAll("#judge .opt").forEach(b=>b.onclick=()=>choose(b.dataset.a));
- if(focus) $(".opt").focus();
-}
-function choose(a){
- const q=Q[i], tt=t();
- if(a==="ng"&&picked===null){ picked="ng";
-  $("#reasons").innerHTML=`<p class="crit" style="margin-top:14px">${tt.why}</p><div class="reasons">${tt.reasons.map((r,k)=>`<button class="reason" data-r="${k}">${r}</button>`).join("")}</div>`;
-  document.querySelectorAll("#judge .reason").forEach(b=>b.onclick=()=>judge("ng",+b.dataset.r)); document.querySelector("#judge .reason").focus(); return; }
- judge(a,null);
-}
-function judge(a,r){
- const q=Q[i], tt=t(); const right=(a===q.a)&&(a==="ok"||r===q.r);
- if(right) correct++;
- // 合議の演出：他2名の判定（正解に寄せつつ時々割れる）
- const peers=[0,1].map(k=>(Math.random()<0.85?q.a:(q.a==="ok"?"ng":"ok")));
- const all=[a,...peers]; const agree=all.every(x=>x===q.a);
- const expl=q.a==="ok"?(L==="ja"?"対象が全体まで写り、写り込みもありません。設備の確認に使えます。":"The whole object is in frame with nothing sensitive. Usable."):(L==="ja"?`使えません：${tt.reasons[q.r]}`:`Not usable: ${tt.reasons[q.r]}`);
- document.querySelectorAll("#judge .opt,#judge .reason").forEach(b=>b.disabled=true);
- $("#fb").innerHTML=`<div class="fb ${right?'good':'bad'}"><b>${right?tt.good:tt.bad}</b>${expl}<div class="peers">${tt.peers}${peers.map(p=>`<span>${p==="ok"?tt.ok:tt.ng}</span>`).join("")}<br>${agree?tt.agree:tt.disagree}</div></div><button class="next" id="next">${i<Q.length-1?tt.next:tt.finish}</button>`;
- $("#next").onclick=()=>{ i++; if(i<Q.length) renderQ(true); else final(); }; $("#next").focus();
-}
-function final(){
- prog(); const tt=t(); const rank=correct>=9?2:correct>=6?1:0; const eligible=correct>=9;
- $("#card").innerHTML=`<div class="final"><div class="score">${tt.score(correct)}</div><div class="rank">${tt.rank[rank]}</div>
- <p style="color:var(--ink2);max-width:36em;margin:10px auto 0">${L==="ja"?"この判定は、本物のピクトレでは在宅の鑑定士が担い、3人の一致で確定します。海外からでも、外出が難しくても、街を確かめる仕事に参加できます。":"In the real Pictree, home-based reviewers make these calls, and three matching votes make them final. You can take part from overseas or from home."}</p>
- 
- <div class="outs"><a class="pri" href="#faq">${tt.play}</a><button id="again">${tt.again}</button></div></div>`;
- $("#again").onclick=()=>{i=0;correct=0;renderQ(true);};
- 
-}
-document.querySelectorAll("#judge .lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;document.querySelectorAll("#judge .lang button").forEach(x=>x.setAttribute("aria-pressed",x===b));const tt=t();$("#t-title").textContent=tt.title;$("#t-lead").textContent=tt.lead;$("#t-acc").textContent=tt.acc;if(i<Q.length)renderQ();else final();});
-renderQ();
 
 })();</script>
 <script>(function(){
