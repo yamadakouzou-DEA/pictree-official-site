@@ -31,7 +31,7 @@ for a in top.find_all("a", href=True):
     title = re.sub(r"(開催のお知らせ|詳細|シーズン詳細.*|ミッション詳細.*|開催決定.*|＆.*)$", "", title.strip()).strip() or "ミッション"
     when, desc = EXTRA.get(path, ("詳細はお知らせで", ""))
     cards.append(f'  <a class="mi" href="{path}"><div class="ph" style="background-image:url({src})"></div><div class="bd"><div class="meta"><span class="tag">開催中</span><span>{when}</span></div><h3>{html.escape(title)}</h3>' + (f"<p>{desc}</p>" if desc else "") + "</div></a>")
-machi = '  <a class="mi" href="/news/8596/"><div class="ph zauo">ピクトレ 防災まち歩き</div><div class="bd"><div class="meta"><span class="tag">開催中</span><span>2026/12/1〜2027/3/31</span></div><h3>防災まち歩き</h3><p>防災設備を見つける「発見編」と、見つけた場所まで歩く「避難訓練編」</p></div></a>'
+machi = '  <a class="mi" href="/news/8596/"><div class="ph" style="background-image:url(/assets/bn-machiaruki.png)"></div><div class="bd"><div class="meta"><span class="tag">開催中</span><span>2026/12/1〜2027/3/31</span></div><h3>防災まち歩き</h3><p>防災設備を見つける「発見編」と、見つけた場所まで歩く「避難訓練編」</p></div></a>'
 block = '<div class="missions">\n' + machi + "\n" + "\n".join(cards) + '\n </div>\n <p class="lead" style="margin-top:18px">あなたの会社・地域でも、防災まち歩きを開けます。<a href="/business/#machiaruki">法人・自治体の方へ →</a></p>'
 s = open(TOP, encoding="utf-8").read()
 s, n = re.subn(r'<div class="missions">.*?</div>\s*(?:<p class="lead" style="margin-top:18px">.*?</p>\s*)?</div></section>', block + "\n</div></section>", s, count=1, flags=re.S)
