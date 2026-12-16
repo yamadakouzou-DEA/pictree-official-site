@@ -402,6 +402,7 @@ h2,.sec-h{color:var(--navy)}
 @media(max-width:760px){.how{gap:30px}.how>div{padding-top:28px}.how>div::before{grid-column:auto}}
 
 /* reward */
+.panel{position:relative}.panel .pv{position:absolute;right:18px;bottom:14px;width:150px;height:150px;object-fit:contain;pointer-events:none}.panel:has(.pv) ul{padding-right:150px}@media(max-width:760px){.panel .pv{width:104px;height:104px;right:10px;bottom:10px}.panel:has(.pv) ul{padding-right:100px}}
 .panel h3{font-weight:900;display:flex;align-items:center;gap:10px}
 .panel h3::before{content:"";width:30px;height:30px;flex:none;border-radius:50%;border:3px solid var(--ol);background:var(--yl) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z' fill='%2311385F'/%3E%3C/svg%3E") center/18px no-repeat}
 .panel:nth-child(2) h3::before{background-color:var(--gl);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 15l5-5 4 4 6-7' stroke='%2311385F' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
@@ -557,8 +558,8 @@ footer{border-top:0}
 <section id="reward" class="tint"><div class="wrap">
  <h2><span class="hl">特典と上達</span></h2>
  <div class="two">
-  <div class="panel"><h3>特典</h3><p>撮影ごとのポイント、チーム順位の特典、お宝電柱、宝くじ。シーズンやミッションごとに条件が違います。</p><ul><li>ポイントはギフト券などに交換</li><li>週間賞・月間賞・シーズンの表彰</li><li>特典の条件は各ミッションの説明に明記</li></ul></div>
-  <div class="panel"><h3>上達すると、次の任務が来る</h3><p>撮影の腕は記録されます。審査通過率の高い参加者は「プロピクター」として認定され、電柱の根元を複数の画角で撮る、などの難度の高い撮影に招待されます。</p><ul><li>クオリティチャレンジ上位者を認定</li><li>認定者限定の特別シーズン</li><li>撮る人から、判定する人へ（準備中）</li></ul></div>
+  <div class="panel"><img class="pv" src="assets/sd-mascot-card-l.png" alt=""><h3>特典</h3><p>撮影ごとのポイント、チーム順位の特典、お宝電柱、宝くじ。シーズンやミッションごとに条件が違います。</p><ul><li>ポイントはギフト券などに交換</li><li>週間賞・月間賞・シーズンの表彰</li><li>特典の条件は各ミッションの説明に明記</li></ul></div>
+  <div class="panel"><img class="pv" src="assets/sd-mascot-card-r.png" alt=""><h3>上達すると、次の任務が来る</h3><p>撮影の腕は記録されます。審査通過率の高い参加者は「プロピクター」として認定され、電柱の根元を複数の画角で撮る、などの難度の高い撮影に招待されます。</p><ul><li>クオリティチャレンジ上位者を認定</li><li>認定者限定の特別シーズン</li><li>撮る人から、判定する人へ（準備中）</li></ul></div>
  </div>
 </div></section>
 
