@@ -509,6 +509,25 @@ h1,h2,h3,.aru .c b{word-break:auto-phrase}
 @media(max-width:860px){.how4{grid-template-columns:1fr 1fr}.ba-maps{grid-template-columns:1fr}.rec{grid-template-columns:1fr}}
 @media(max-width:520px){.how4 .ph{height:240px}}
 @media(max-width:900px){.hero .wrap{gap:20px}.hero .wrap>div:first-child{display:contents}.hero h1{order:1}.hero-ph{order:2}.hero .lead{order:3;margin-top:0}.hero .cta{order:4;margin-top:4px}}
+
+/* national */
+.nat{background:#141A38;color:#E6EAF5;padding:72px 0}
+.nat .k{color:#FFD43B;font-weight:700;margin:0 0 8px}
+.nat-h{color:#fff;font-size:clamp(24px,3.2vw,38px);line-height:1.4;margin:0}
+.nat-h b{font-family:var(--fnum);font-weight:800;font-size:1.9em;color:#FFD43B;letter-spacing:.01em;margin:0 .08em}
+.nat-h b small{font-family:var(--fd);font-size:.42em;margin-left:2px}
+.nat-sub{color:#C9D1E6;margin:14px 0 0;max-width:46em}
+.nat-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-top:32px}
+.nat-map{margin:0}.nat-map img{width:100%;display:block}
+.nat-map figcaption{font-size:12.5px;color:#9AA4C2;margin-top:6px}
+.nat-cards{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.nat-cards li{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:10px 18px 10px 10px}
+.nat-cards img{width:96px;height:96px;object-fit:cover;border-radius:10px;display:block}
+.nat-cards em{font-style:normal;font-weight:800;color:#D2553A;font-size:13.5px}
+.nat-cards b{display:block;color:var(--navy);font-size:18px;font-weight:900;line-height:1.4}
+.nat-cards span{font-size:13px;color:var(--ink2)}
+.nat .asof{color:#9AA4C2;margin-top:22px}
+@media(max-width:860px){.nat-grid{grid-template-columns:1fr}.nat-h br.pc{display:none}.nat-cards li{grid-template-columns:76px 1fr}.nat-cards img{width:76px;height:76px}.nat-cards b{font-size:16px}}
 </style>
 </head>
 <body>
@@ -539,17 +558,15 @@ h1,h2,h3,.aru .c b{word-break:auto-phrase}
  <p class="asof">登録者数は2026年12月15日時点。防災の記録は「ピクトレ防災チャンピオンシップ2026」（2026年8月1日〜11月30日、全47都道府県）の確定値。ピクトレは、東京電力との合弁会社 Growth Ring Grid Pte. Ltd. が2024年から運営しています。2024年度グッドデザイン賞受賞。</p>
 </div></section>
 
-<section id="niigata" class="nba"><div class="wrap">
- <div class="ba-head">
-  <p class="k">街に残ったもの：新潟市「にいがた2km防災実証」</p>
-  <p class="ba-num"><span>4週間で、地図に記録された防災設備が</span><b>133<small>か所</small></b><i aria-hidden="true">→</i><b class="after">570<small>か所</small></b></p>
-  <p class="ba-sub">2026年11月1日〜29日、新潟駅〜万代〜古町の軸線から500mの範囲。4週間の記録は2,741件。</p>
+<section id="national" class="nat"><div class="wrap">
+ <p class="k">街に残ったもの</p>
+ <h2 class="nat-h">全国で、<b>39.1<small>万件</small></b>の防災設備が<br class="pc">見つかり、記録されました。</h2>
+ <p class="nat-sub">全47都道府県・1,059市区町村。プレイヤーが街を歩いて見つけ、撮影した防災設備の記録です。写真からは、設備の状態も分かります。</p>
+ <div class="nat-grid">
+  <figure class="nat-map"><img src="/assets/biz-japan-map.png" alt="記録例の撮影地を示した日本地図" loading="lazy"><figcaption>プレイヤーが撮影した写真から。場所は市の単位で表示しています。</figcaption></figure>
+  <ol class="nat-cards"><li><img src="/assets/biz-cond1.jpg" alt="津波避難ビルの標識の写真" loading="lazy"><div><em>1　色あせ・文字のかすれ</em><b>津波避難ビルの標識</b><span>愛知県名古屋市　撮影：atto</span></div></li><li><img src="/assets/biz-cond2.jpg" alt="応急給水施設の看板の写真" loading="lazy"><div><em>2　落書き</em><b>応急給水施設の看板</b><span>愛知県名古屋市　撮影：おちび</span></div></li><li><img src="/assets/biz-cond3.jpg" alt="消火器ボックスの写真" loading="lazy"><div><em>3　さび・塗装はがれ</em><b>消火器ボックス</b><span>大阪府大阪市　撮影：(◠‿◠)♩</span></div></li><li><img src="/assets/biz-cond4.jpg" alt="避難場所の標識の写真" loading="lazy"><div><em>4　色あせ</em><b>避難場所の標識</b><span>栃木県宇都宮市　撮影：蒼海@ウボァー</span></div></li></ol>
  </div>
- <div class="ba-maps">
-  <div><em>Before（開始時）</em><figure class="ph " style="--ar:4/3"><div class="ph-box"><svg viewBox="0 0 24 24"><path d="M3 6.5l6-3 6 3 6-3v14l-6 3-6-3-6 3z"/><path d="M9 3.5v14M15 6.5v14"/></svg><b>地図：開始時の防災設備（133か所）</b><span>配信用スライド#19の新潟素材。After と同じ縮尺・同じ範囲</span></div></figure></div>
-  <div><em class="after">After（4週間後）</em><figure class="ph " style="--ar:4/3"><div class="ph-box"><svg viewBox="0 0 24 24"><path d="M3 6.5l6-3 6 3 6-3v14l-6 3-6-3-6 3z"/><path d="M9 3.5v14M15 6.5v14"/></svg><b>地図：4週間後の防災設備（570か所）</b><span>Before と同じ縮尺・同じ範囲</span></div></figure></div>
- </div>
- <p class="asof">出典：ピクトレ防災チャンピオンシップ2026 公式結果。全国では1,059市区町村で167万件の記録（記録数）。</p>
+ <p class="asof">ピクトレ防災チャンピオンシップ2026（2026年8月1日〜11月30日）の発見の記録 391,959件。避難訓練の記録とあわせて167万件。</p>
 </div></section>
 <section id="players" class="tint"><div class="wrap">
  <h2><span class="hl">遊んでいるのは、働き盛りの地域の生活者</span></h2>
