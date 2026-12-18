@@ -40,7 +40,7 @@ def img_out(src,dst,maxw=1600):
   im.save(dst,quality=85,optimize=True)
 ec_jobs=[]
 items=[]
-for f in sorted(glob.glob(os.path.join(ROOT,'content/learn/*.md'))):
+for f in sorted(glob.glob(os.path.join(ROOT,'content/learn/[!_]*.md'))):
   raw=open(f,encoding='utf-8').read();_,fm,body=raw.split('---',2)
   m=dict(re.findall(r'^(\w+):\s*(.*)$',fm,re.M));slug=os.path.basename(f)[:-3]
   imgdir=os.path.join(ROOT,'content/learn/img',slug);outdir=os.path.join(ROOT,'site/learn',slug);os.makedirs(outdir,exist_ok=True)
