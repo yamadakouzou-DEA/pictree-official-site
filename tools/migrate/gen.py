@@ -73,7 +73,7 @@ def footer_links(lang):
     return [("/terms-of-use/", "利用規約"), ("/policy/", "プライバシーポリシー"), ("/payment-services-act/", "資金決済法に基づく表示"),
             ("/terms/", "特定商取引法に基づく表示"), ("/faq/", "よくある質問"), ("/form/", "お問い合わせ")]
 
-NAV = {"ja": '<li><a href="/">トップ</a></li><li><a href="/news/">ニュース</a></li><li><a href="/business/">法人・自治体の方へ</a></li>',
+NAV = {"ja": '<li><a href="/">トップ</a></li><li><a href="/news/">ニュース</a></li><li><a href="/learn/">防災のまなび</a></li><li><a href="/business/">法人・自治体の方へ</a></li>',
        "en": '<li><a href="/en/">Home</a></li><li><a href="/en/news/">News</a></li>'}
 
 TEMPLATE = open(os.path.join(os.path.dirname(__file__), "article.html"), encoding="utf-8").read()

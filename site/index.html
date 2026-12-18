@@ -20,6 +20,12 @@
 #count .mapbox .cap{z-index:500;background:rgba(17,56,95,.7);padding:4px 8px;border-radius:6px}
 #count .leaflet-control-attribution{display:none}
 #count .pict{display:none}
+.lcards{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.lcards a{display:block;height:100%;background:#fff;border:2px solid var(--navy);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 5px 0 var(--navy);transition:transform .15s}
+.lcards a:hover{transform:translateY(-2px)}
+.lcards img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;border-bottom:2px solid var(--navy)}
+.lcards b{display:block;padding:12px 16px 16px;font-size:15.5px;line-height:1.55;color:var(--navy)}
+@media(max-width:860px){.lcards{grid-template-columns:1fr}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
@@ -442,7 +448,7 @@ footer{border-top:0}
 <body>
 <header><div class="wrap nav">
  <a class="logo" href="/"><img src="assets/logo.png" alt="ピクトレ"></a>
- <ul><li><a href="#count">ニッポンを数える</a></li><li><a href="#missions">ミッション</a></li><li><a href="#how">遊び方</a></li><li><a href="#news">ニュース</a></li></ul>
+ <ul><li><a href="#count">ニッポンを数える</a></li><li><a href="#missions">ミッション</a></li><li><a href="#how">遊び方</a></li><li><a href="#news">ニュース</a></li><li><a href="/learn/">防災のまなび</a></li></ul>
  <a class='biz' href='/business/'>法人・自治体の方へ</a>
  <a class="dl" href="#faq">アプリを入れる</a>
 </div></header>
@@ -529,6 +535,15 @@ footer{border-top:0}
  <p style="margin:16px 0 0;font-size:14px"><a href="/news/" style="color:var(--blue);font-weight:700">ニュース一覧へ →</a></p>
 </div></section>
 
+<section id="learn"><div class="wrap">
+ <h2><span class="hl">防災のまなび</span></h2>
+ <p class="lead">街を歩いて気づいたこと、調べてわかった防災のこと。ピクトレの体験者の声をお届けします。</p>
+<!-- learn:start -->
+<ul class="lcards"><li><a href="/learn/saigai-hamigaki/"><img src="/learn/saigai-hamigaki/hero.jpg" alt="" loading="lazy"><b>災害時の歯みがき、調べてみたら想像以上に大事だった</b></a></li><li><a href="/learn/oyako-machiaruki-event/"><img src="/learn/oyako-machiaruki-event/hero.jpg" alt="" loading="lazy"><b>防災学習イベント、開催してみました！</b></a></li><li><a href="/learn/okashi-omocha-bichiku/"><img src="/learn/okashi-omocha-bichiku/hero.jpg" alt="" loading="lazy"><b>避難所のストレスと、お菓子・おもちゃの備蓄</b></a></li></ul>
+<!-- learn:end -->
+ <p style="margin:16px 0 0;font-size:14px"><a href="/learn/" style="color:var(--blue);font-weight:700">防災のまなび一覧へ →</a></p>
+</div></section>
+
 <section id="faq" class="dl-sec"><div class="wrap">
  <div class="dlbox">
   <div><h2><span class="hl">アプリを入れて、近くのピンへ</span></h2><ul><li>すべての機能を無料で遊べます・iOS 15以降／Android 8.0以降</li><li>撮るのは公共の設備だけ。人や車のナンバーは写さない</li><li>私有地には入らない。安全な場所から撮影</li><li>困ったときはFAQ・サポートへ</li></ul></div>
@@ -542,7 +557,7 @@ footer{border-top:0}
  <div class="cols">
   <div><img src="assets/logo.png" alt="ピクトレ" style="height:30px"><p style="margin-top:8px">街を歩く。その行動が、社会を動かす。</p><div style="display:flex;gap:12px;margin-top:12px"><a href="https://x.com/pictree_dea"><img src="assets/ico-x.svg" alt="X" style="height:20px"></a><a href="https://www.youtube.com/@pictree_dea"><img src="assets/ico-youtube.svg" alt="YouTube" style="height:20px"></a><a href="https://www.tiktok.com/@pictree_dea"><img src="assets/ico-tiktok.svg" alt="TikTok" style="height:20px"></a><a href="https://www.instagram.com/pictree_dea/"><img src="assets/ico-insta.svg" alt="Instagram" style="height:20px"></a></div></div>
   <div><b>遊ぶ</b><ul><li><a href="#count">ニッポンを数える</a></li><li><a href="#missions">開催中のミッション</a></li><li><a href="#how">遊び方</a></li><li><a href="#reward">特典と上達</a></li><li><a href="/faq/">FAQ・サポート</a></li></ul></div>
-  <div><b>知る</b><ul><li><a href="#impact">撮影の行き先</a></li><li><a href="/news/">ニュース</a></li><li><a href="/business/">法人・自治体の方へ</a></li><li><a href="/form/">お問い合わせ</a></li></ul></div>
+  <div><b>知る</b><ul><li><a href="#impact">撮影の行き先</a></li><li><a href="/news/">ニュース</a></li><li><a href="/learn/">防災のまなび</a></li><li><a href="/business/">法人・自治体の方へ</a></li><li><a href="/form/">お問い合わせ</a></li></ul></div>
   <div><b>規約</b><ul><li><a href="/terms-of-use/">利用規約</a></li><li><a href="/policy/">プライバシーポリシー</a></li><li><a href="/payment-services-act/">資金決済法に基づく表示</a></li><li><a href="/terms/">特定商取引法に基づく表示</a></li></ul></div>
  </div>
  <p class="copy">© Growth Ring Grid Pte. Ltd.</p>

@@ -2,7 +2,7 @@
 
 ## 記事を足す
 1. 原稿を `content/learn/<英字のスラッグ>.md` に置く（先頭に下の項目）
-2. `python3 tools/learn/build.py` → `site/learn/` ができる → push で公開
+2. `python3 tools/learn/build.py` → `site/learn/` と、トップページの「防災のまなび」欄（新しい順に3本）ができる → push で公開
 
 ```
 ---

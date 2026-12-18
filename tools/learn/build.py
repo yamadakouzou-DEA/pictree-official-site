@@ -77,3 +77,9 @@ idx=re.sub(r'<div class="meta">.*?</div>','',idx,count=1,flags=re.S).replace('<a
 os.makedirs(os.path.join(ROOT,'site/learn'),exist_ok=True)
 open(os.path.join(ROOT,'site/learn/index.html'),'w',encoding='utf-8').write(idx)
 print(len(items),'articles')
+
+# トップページの「防災のまなび」欄（新しい順に3本）
+tp=os.path.join(ROOT,'site/index.html');t=open(tp,encoding='utf-8').read()
+cards='<ul class="lcards">'+''.join(f'<li><a href="/learn/{s_}/"><img src="{m_["thumb"]}" alt="" loading="lazy"><b>{html.escape(m_["title"])}</b></a></li>' for d_,s_,m_ in items[:3])+'</ul>'
+t=re.sub(r'<!-- learn:start -->.*?<!-- learn:end -->','<!-- learn:start -->\n'+cards+'\n<!-- learn:end -->',t,flags=re.S)
+open(tp,'w',encoding='utf-8').write(t)
