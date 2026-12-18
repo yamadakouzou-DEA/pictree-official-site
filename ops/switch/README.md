@@ -4,7 +4,7 @@ pictree.greenwaygrid.global のDNSは変えず、Lightsail上のApacheから新�
 
 ## 事前（山田・Claude側）
 - 新サイトのトップ（/）・/business/・/en/ を公開済みであること（switch.sh が確認する）
-- `site/_headers`（noindex）を削除して公開済みであること（switch.sh が確認する）
+- `site/_headers` の `/*` の2行（noindex）を削除して公開済みであること（`/learn/*` は残してよい）（switch.sh が確認する）
 - 直前に旧WordPressのニュース差分を取り込み済みであること
 
 ## 切り替え（Lightsailのブラウザ接続で、15分ほど）
